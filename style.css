@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(49, 49, 49);
+}
+#titulo{
+    color: rgb(255, 255, 255);
+    text-align: center;
+    font-family: 'Impact';
+}
+
+.paragrafo{
+    color: rgb(255, 255, 255);
+    font-family: 'Arial';
+    font-size: large;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px;
+}
+
+#paragrafoFoto{
+    display: flex;
+    flex-direction: row;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px;
+}
+
+#paragrafoFoto2{
+    display: flex;
+    flex-direction: row-reverse;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px;
+}
+
+.foto{
+    width: 200px;
+}
+
+.link{
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px;
+}
